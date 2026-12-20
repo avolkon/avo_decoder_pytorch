@@ -1,0 +1,4 @@
+# Зависимости по импортам notebooks/starter_template.ipynb (ячейка 2).
+# В Colab оба пакета уже установлены; версии в шаблоне не зафиксированы.
+torch
+matplotlib

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch checkpoints and run folders created by the notebook
+*.pt
+*.pth
+*.ckpt
+artifacts/
+artifacts_quick/
+
+# Data downloaded by the notebook
+onegin.txt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
